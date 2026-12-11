@@ -22,3 +22,5 @@ Available installer version: **0.31.1-beta.1**.
 هذه نسخة تجريبية. لم تُوثَّق ملفات Mac لدى Apple، ولا تحمل ملفات Windows شهادة ناشر. لا تتوفر حاليًا ملفات تثبيت لأجهزة Intel Mac أو Linux. شيفرة التطبيق في مستودع خاص، وهذا المستودع مخصص للتنزيلات.
 
 These beta installers are not Apple-notarized and do not have a Windows publisher certificate. Intel Mac and Linux installers are not currently available. Application source remains private; this repository contains public downloads.
+
+[Moeen design system](https://app.moeen.dev/design-system) (product owners only).
