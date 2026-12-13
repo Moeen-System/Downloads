@@ -1,0 +1,6 @@
+c36a1843c42581cea093c591f775b6bca677df4abfd1dccd29b6b9f7c591941f  Deer_0.55.0-beta.1_aarch64.dmg
+c84ce34e0f64334f4b95d97e2b6329368bede42bbc80f6f05a03883b5a01a4bd  Deer_0.55.0-beta.1_x64-setup.exe
+6fe78df29fab01af0917f52e2613c01d431b6f915fbe7a359b745255f045ef66  moeen_production_0.55.0-beta.1_darwin_aarch64.tar.gz
+dde8b1eb56a4c874a607f7fc182474011f8c0085b657fe42e370a8f7df8c12cf  moeen_production_0.55.0-beta.1_darwin_aarch64.tar.gz.sig
+c84ce34e0f64334f4b95d97e2b6329368bede42bbc80f6f05a03883b5a01a4bd  moeen_production_0.55.0-beta.1_windows_x86_64.exe
+f273ee35f998082e09e41501ef912880390ad8ffb427e1d35714c9c5a72607c3  moeen_production_0.55.0-beta.1_windows_x86_64.exe.sig
