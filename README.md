@@ -8,12 +8,12 @@ Choose your platform below. Installers are published under Releases, rather than
 
 | الجهاز / Platform | التنزيل / Download |
 | --- | --- |
-| Mac بمعالج Apple silicon / Apple silicon Mac | [تنزيل ملف DMG / Download DMG](https://github.com/Moeen-System/Downloads/releases/download/v0.56.0-beta.1/Deer_0.56.0-beta.1_aarch64.dmg) |
-| Windows x64 | [تنزيل ملف التثبيت / Download installer](https://github.com/Moeen-System/Downloads/releases/download/v0.56.0-beta.1/Deer_0.56.0-beta.1_x64-setup.exe) |
+| Mac بمعالج Apple silicon / Apple silicon Mac | [تنزيل ملف DMG / Download DMG](https://github.com/Moeen-System/Downloads/releases/download/v0.57.0-beta.1/Deer_0.57.0-beta.1_aarch64.dmg) |
+| Windows x64 | [تنزيل ملف التثبيت / Download installer](https://github.com/Moeen-System/Downloads/releases/download/v0.57.0-beta.1/Deer_0.57.0-beta.1_x64-setup.exe) |
 
-الإصدار المتاح للتنزيل: **0.56.0-beta.1**.
+الإصدار المتاح للتنزيل: **0.57.0-beta.1**.
 
-Available installer version: **0.56.0-beta.1**.
+Available installer version: **0.57.0-beta.1**.
 
 [جميع الإصدارات وملاحظات التثبيت / All releases and installation notes](https://github.com/Moeen-System/Downloads/releases)
 
